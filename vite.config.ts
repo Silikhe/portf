@@ -8,6 +8,15 @@ import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 import { imagetools } from "vite-imagetools";
 
 export default defineConfig({
+  vite: {
+    define: {
+      "import.meta.env.VITE_PUBLIC_ORIGIN": JSON.stringify(
+        process.env.VERCEL_PROJECT_PRODUCTION_URL
+          ? "https://" + process.env.VERCEL_PROJECT_PRODUCTION_URL
+          : "",
+      ),
+    },
+  },
   plugins: [imagetools({ include: "**/*.{heif,avif,jpeg,jpg,png,tiff,webp,gif}?*" })],
   nitro: { preset: "vercel" },
   tanstackStart: {

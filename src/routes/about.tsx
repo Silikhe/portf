@@ -1,20 +1,8 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 
 export const Route = createFileRoute("/about")({
-  head: () => ({
-    meta: [
-      { title: "About & Contact — Silikhe" },
-      {
-        name: "description",
-        content: "About Silikhe — a product designer based in Kenya — and how to get in touch.",
-      },
-      { property: "og:title", content: "About & Contact — Silikhe" },
-      {
-        property: "og:description",
-        content: "About Silikhe — a product designer based in Kenya — and how to get in touch.",
-      },
-    ],
-  }),
+  head: () => pageHead("/about"),
   component: AboutPage,
 });
 
@@ -61,7 +49,9 @@ function AboutPage() {
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(255,255,255,0.06),transparent_22%)]" />
         <div className="grid grid-cols-12 gap-6 md:gap-8">
           <div className="col-span-12 md:col-span-3">
-            <p className="text-[11px] uppercase tracking-[0.22em] text-muted-foreground">About</p>
+            <h1 className="text-[11px] uppercase tracking-[0.22em] text-muted-foreground">
+              About<span className="sr-only"> Silas Silikhe</span>
+            </h1>
           </div>
           <div className="col-span-12 md:col-span-8 md:col-start-4">
             <p className="text-[26px] md:text-[40px] leading-[1.2] tracking-[-0.02em] font-medium">

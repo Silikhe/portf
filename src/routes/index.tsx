@@ -1,27 +1,13 @@
+import { pageHead } from "@/lib/seo";
 import { useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import profile from "@/assets/profile.png?w=640;1024;1400&withoutEnlargement&format=avif;webp&quality=82&as=picture";
+import profile from "@/assets/profile.png?w=96;160;240;320;480&withoutEnlargement&format=avif;webp&quality=82&as=picture";
 import { ProjectImage } from "@/components/project-image";
 import { SiteHeader } from "@/components/site-header";
 import { projects } from "@/lib/projects";
 
 export const Route = createFileRoute("/")({
-  head: () => ({
-    meta: [
-      { title: "Silikhe — Product Designer" },
-      {
-        name: "description",
-        content:
-          "Silikhe is a product designer based in Kenya, crafting innovative, user-centric digital experiences for global teams.",
-      },
-      { property: "og:title", content: "Silikhe — Product Designer" },
-      {
-        property: "og:description",
-        content:
-          "Product designer based in Kenya, crafting innovative, user-centric digital experiences for global teams.",
-      },
-    ],
-  }),
+  head: () => pageHead("/"),
   component: Index,
 });
 
@@ -57,10 +43,10 @@ function CircleBadge() {
       <div className="absolute inset-[14%] overflow-hidden rounded-full ring-1 ring-white/10 transition-transform duration-500 group-hover:scale-[1.02]">
         <ProjectImage
           image={profile}
-          alt="Silikhe"
+          alt="Portrait of Silas Silikhe"
           loading="eager"
           fetchPriority="high"
-          sizes="(min-width: 1024px) 177px, (min-width: 640px) 123px, 96px"
+          sizes="(min-width: 1024px) 150px, (min-width: 768px) 127px, (min-width: 640px) 104px, 81px"
           className="h-full w-full object-cover object-center"
         />
         <div
@@ -152,10 +138,10 @@ function Index() {
                 {p.cover ? (
                   <ProjectImage
                     image={p.cover}
-                    alt={p.name}
+                    alt={`${p.name} — ${p.client} product design preview`}
                     loading={i === 0 ? "eager" : "lazy"}
-                    fetchPriority={i === 0 ? "high" : "auto"}
-                    sizes="(min-width: 768px) 50vw, 100vw"
+                    fetchPriority="auto"
+                    sizes="(min-width: 1440px) 640px, (min-width: 768px) calc(50vw - 80px), (min-width: 640px) calc(50vw - 36px), calc(100vw - 32px)"
                     className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.08]"
                   />
                 ) : (

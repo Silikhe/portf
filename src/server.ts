@@ -40,8 +40,52 @@ async function normalizeCatastrophicSsrResponse(response: Response): Promise<Res
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
     try {
+      const url = new URL(request.url);
+      if (url.pathname === "/robots.txt" || url.pathname === "/sitemap.xml") {
+        const origin = import.meta.env.VITE_PUBLIC_ORIGIN || url.origin;
+        const sitemap = url.pathname === "/sitemap.xml";
+        let content = "User-agent: *\nAllow: /\nSitemap: " + origin + "/sitemap.xml\n";
+        if (sitemap) {
+          const { projects } = await import("./lib/projects");
+          const paths = ["/", "/about", "/work", ...projects.map((p) => "/work/" + p.slug)];
+          content =
+            '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
+            paths
+              .map(
+                (path) =>
+                  "<url><loc>" +
+                  new URL(path, origin).href.replaceAll("&", "&amp;") +
+                  "</loc></url>",
+              )
+              .join("\n") +
+            "</urlset>";
+        }
+        return new Response(request.method === "HEAD" ? null : content, {
+          headers: {
+            "Content-Type": (sitemap ? "application/xml" : "text/plain") + "; charset=utf-8",
+            "Cache-Control": "public, max-age=300, s-maxage=3600",
+          },
+        });
+      }
       const handler = await getServerEntry();
       const response = await handler.fetch(request, env, ctx);
+      // Only cache successful, anonymous portfolio HTML at the edge.
+      if (
+        request.method === "GET" &&
+        !url.search &&
+        response.status === 200 &&
+        /^\/(?:about|work(?:\/[a-z0-9-]+)?)?$/.test(url.pathname) &&
+        response.headers.get("content-type")?.includes("text/html") &&
+        !request.headers.has("authorization") &&
+        !request.headers.has("cookie") &&
+        !response.headers.has("set-cookie") &&
+        !response.headers.has("cache-control")
+      ) {
+        response.headers.set(
+          "Cache-Control",
+          "public, max-age=0, s-maxage=3600, stale-while-revalidate=60",
+        );
+      }
       return await normalizeCatastrophicSsrResponse(response);
     } catch (error) {
       console.error(error);

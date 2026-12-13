@@ -1,0 +1,203 @@
+{
+  "base": [
+    {
+      "w": 2160,
+      "h": 2172,
+      "webp": "/assets/portfolio/base-1-480-eed30307b66d.webp 480w, /assets/portfolio/base-1-720-58e30184cf0e.webp 720w, /assets/portfolio/base-1-1080-ed7098f6ff9c.webp 1080w, /assets/portfolio/base-1-1440-95bb2bff0229.webp 1440w, /assets/portfolio/base-1-2160-b2971bde3fcb.webp 2160w",
+      "color": "#090909"
+    },
+    {
+      "w": 2160,
+      "h": 2892,
+      "webp": "/assets/portfolio/base-2-480-ebcf90909525.webp 480w, /assets/portfolio/base-2-720-228edab11ccb.webp 720w, /assets/portfolio/base-2-1080-2b68e9137c49.webp 1080w, /assets/portfolio/base-2-1440-afea0477c43e.webp 1440w, /assets/portfolio/base-2-2160-669703d1b007.webp 2160w",
+      "color": "#090909"
+    }
+  ],
+  "cargo": [],
+  "chlorox": [],
+  "comply": [
+    {
+      "w": 2160,
+      "h": 2160,
+      "webp": "/assets/portfolio/comply-1-480-3caaeaec39a9.webp 480w, /assets/portfolio/comply-1-720-421e49ab779b.webp 720w, /assets/portfolio/comply-1-1080-7533d38df8e6.webp 1080w, /assets/portfolio/comply-1-1440-5ef2301a385f.webp 1440w, /assets/portfolio/comply-1-2160-11bcb00f014e.webp 2160w",
+      "color": "#090909"
+    },
+    {
+      "w": 2160,
+      "h": 2160,
+      "webp": "/assets/portfolio/comply-2-480-a3f01167ccff.webp 480w, /assets/portfolio/comply-2-720-6ee2f68d8304.webp 720w, /assets/portfolio/comply-2-1080-1baa47392af5.webp 1080w, /assets/portfolio/comply-2-1440-3b1728e54007.webp 1440w, /assets/portfolio/comply-2-2160-58160374b617.webp 2160w",
+      "color": "#090909"
+    },
+    {
+      "w": 2160,
+      "h": 1848,
+      "webp": "/assets/portfolio/comply-3-480-1d7f636c7ba9.webp 480w, /assets/portfolio/comply-3-720-13a48829fc45.webp 720w, /assets/portfolio/comply-3-1080-c58a3b7cf64a.webp 1080w, /assets/portfolio/comply-3-1440-3c29cb34e6a1.webp 1440w, /assets/portfolio/comply-3-2160-c9f9ee430c81.webp 2160w",
+      "color": "#090909"
+    },
+    {
+      "w": 2160,
+      "h": 2172,
+      "webp": "/assets/portfolio/comply-4-480-5865192b9695.webp 480w, /assets/portfolio/comply-4-720-48d90c5442a9.webp 720w, /assets/portfolio/comply-4-1080-f2d30498592f.webp 1080w, /assets/portfolio/comply-4-1440-de75937cf22a.webp 1440w, /assets/portfolio/comply-4-2160-a3b06ea397ba.webp 2160w",
+      "color": "#090909"
+    },
+    {
+      "w": 2160,
+      "h": 2160,
+      "webp": "/assets/portfolio/comply-5-480-0e09c788d683.webp 480w, /assets/portfolio/comply-5-720-7e1581797d6f.webp 720w, /assets/portfolio/comply-5-1080-fce78c6dfd37.webp 1080w, /assets/portfolio/comply-5-1440-2edd06809047.webp 1440w, /assets/portfolio/comply-5-2160-6a0462fe9cba.webp 2160w",
+      "color": "#090909"
+    },
+    {
+      "w": 2160,
+      "h": 2160,
+      "webp": "/assets/portfolio/comply-6-480-a38028f728b8.webp 480w, /assets/portfolio/comply-6-720-a738ed138c54.webp 720w, /assets/portfolio/comply-6-1080-baaa799bab41.webp 1080w, /assets/portfolio/comply-6-1440-c65db96a95e1.webp 1440w, /assets/portfolio/comply-6-2160-378a80317657.webp 2160w",
+      "color": "#090909"
+    },
+    {
+      "w": 2160,
+      "h": 2160,
+      "webp": "/assets/portfolio/comply-7-480-9ad390a5b31c.webp 480w, /assets/portfolio/comply-7-720-1a338dfaac52.webp 720w, /assets/portfolio/comply-7-1080-a60e84c1c26c.webp 1080w, /assets/portfolio/comply-7-1440-04b137e6449b.webp 1440w, /assets/portfolio/comply-7-2160-8f1e45e9ec21.webp 2160w",
+      "color": "#090909"
+    },
+    {
+      "w": 2160,
+      "h": 1582,
+      "webp": "/assets/portfolio/comply-8-480-e8d6782a61ba.webp 480w, /assets/portfolio/comply-8-720-cf10d2528026.webp 720w, /assets/portfolio/comply-8-1080-cc6f9ef3582e.webp 1080w, /assets/portfolio/comply-8-1440-f2902894dbf4.webp 1440w, /assets/portfolio/comply-8-2160-3ba41719f600.webp 2160w",
+      "color": "#090909"
+    }
+  ],
+  "fleet": [
+    {
+      "w": 2160,
+      "h": 2160,
+      "webp": "/assets/portfolio/fleet-1-480-3e59a3323e0d.webp 480w, /assets/portfolio/fleet-1-720-76dd8ab88d0d.webp 720w, /assets/portfolio/fleet-1-1080-52b870da8f30.webp 1080w, /assets/portfolio/fleet-1-1440-026043d49c60.webp 1440w, /assets/portfolio/fleet-1-2160-56a5b933201b.webp 2160w",
+      "color": "#090909"
+    },
+    {
+      "w": 2160,
+      "h": 2358,
+      "webp": "/assets/portfolio/fleet-2-480-3451e7236197.webp 480w, /assets/portfolio/fleet-2-720-a58bd3ced8d1.webp 720w, /assets/portfolio/fleet-2-1080-68386375a83d.webp 1080w, /assets/portfolio/fleet-2-1440-0e37782a44a0.webp 1440w, /assets/portfolio/fleet-2-2160-d5e8f5a931a2.webp 2160w",
+      "color": "#090909"
+    },
+    {
+      "w": 2160,
+      "h": 2160,
+      "webp": "/assets/portfolio/fleet-3-480-566bf6b0de94.webp 480w, /assets/portfolio/fleet-3-720-0b4d4604a77a.webp 720w, /assets/portfolio/fleet-3-1080-10a78b585413.webp 1080w, /assets/portfolio/fleet-3-1440-952016452d52.webp 1440w, /assets/portfolio/fleet-3-2160-65aa0b8eaf08.webp 2160w",
+      "color": "#090909"
+    },
+    {
+      "w": 2160,
+      "h": 2160,
+      "webp": "/assets/portfolio/fleet-4-480-fa882065ec53.webp 480w, /assets/portfolio/fleet-4-720-cb7959e34dae.webp 720w, /assets/portfolio/fleet-4-1080-a6922dd7b44b.webp 1080w, /assets/portfolio/fleet-4-1440-e515ca3d6308.webp 1440w, /assets/portfolio/fleet-4-2160-dc9ae06c613d.webp 2160w",
+      "color": "#090909"
+    },
+    {
+      "w": 2160,
+      "h": 2945,
+      "webp": "/assets/portfolio/fleet-5-480-50fbf15f1436.webp 480w, /assets/portfolio/fleet-5-720-1d4aee96380b.webp 720w, /assets/portfolio/fleet-5-1080-6078254d8e6c.webp 1080w, /assets/portfolio/fleet-5-1440-3df88fa6e386.webp 1440w, /assets/portfolio/fleet-5-2160-e0b80047d31b.webp 2160w",
+      "color": "#090909"
+    }
+  ],
+  "kiqapu": [
+    {
+      "w": 2160,
+      "h": 1921,
+      "webp": "/assets/portfolio/kiqapu-1-480-db6aa1d3d11f.webp 480w, /assets/portfolio/kiqapu-1-720-4f37ac72403c.webp 720w, /assets/portfolio/kiqapu-1-1080-03ebf5c0d7e2.webp 1080w, /assets/portfolio/kiqapu-1-1440-b1e6227b0c02.webp 1440w, /assets/portfolio/kiqapu-1-2160-53f53f7d7816.webp 2160w",
+      "color": "#090909"
+    },
+    {
+      "w": 2160,
+      "h": 2073,
+      "webp": "/assets/portfolio/kiqapu-2-480-69f71ce334a8.webp 480w, /assets/portfolio/kiqapu-2-720-64adc759c849.webp 720w, /assets/portfolio/kiqapu-2-1080-5d7ad57a59dd.webp 1080w, /assets/portfolio/kiqapu-2-1440-aba89d599203.webp 1440w, /assets/portfolio/kiqapu-2-2160-86ebbe1b202b.webp 2160w",
+      "color": "#090909"
+    },
+    {
+      "w": 2160,
+      "h": 2500,
+      "webp": "/assets/portfolio/kiqapu-3-480-269b4136efa1.webp 480w, /assets/portfolio/kiqapu-3-720-b153d3fc6ca6.webp 720w, /assets/portfolio/kiqapu-3-1080-e91e0e6e3301.webp 1080w, /assets/portfolio/kiqapu-3-1440-646365cb7b7b.webp 1440w, /assets/portfolio/kiqapu-3-2160-2dc8ee5f8379.webp 2160w",
+      "color": "#090909"
+    },
+    {
+      "w": 2160,
+      "h": 2697,
+      "webp": "/assets/portfolio/kiqapu-4-480-a1bf7896c393.webp 480w, /assets/portfolio/kiqapu-4-720-c7bcb306c821.webp 720w, /assets/portfolio/kiqapu-4-1080-0606ee5e0afe.webp 1080w, /assets/portfolio/kiqapu-4-1440-87524da48d3c.webp 1440w, /assets/portfolio/kiqapu-4-2160-33e83e17fe4b.webp 2160w",
+      "color": "#090909"
+    },
+    {
+      "w": 2160,
+      "h": 2227,
+      "webp": "/assets/portfolio/kiqapu-5-480-d0370b92d194.webp 480w, /assets/portfolio/kiqapu-5-720-8589f624b1b8.webp 720w, /assets/portfolio/kiqapu-5-1080-c2209b2a3573.webp 1080w, /assets/portfolio/kiqapu-5-1440-616636839ef0.webp 1440w, /assets/portfolio/kiqapu-5-2160-14bb85b82f9e.webp 2160w",
+      "color": "#090909"
+    },
+    {
+      "w": 2160,
+      "h": 2557,
+      "webp": "/assets/portfolio/kiqapu-6-480-2d5896dc0ccd.webp 480w, /assets/portfolio/kiqapu-6-720-f18635494d1e.webp 720w, /assets/portfolio/kiqapu-6-1080-b6a99b932b2e.webp 1080w, /assets/portfolio/kiqapu-6-1440-588168049868.webp 1440w, /assets/portfolio/kiqapu-6-2160-562dca21b806.webp 2160w",
+      "color": "#090909"
+    },
+    {
+      "w": 2160,
+      "h": 3189,
+      "webp": "/assets/portfolio/kiqapu-7-480-e6524fac52eb.webp 480w, /assets/portfolio/kiqapu-7-720-b5eb643aef2e.webp 720w, /assets/portfolio/kiqapu-7-1080-31b803db5902.webp 1080w, /assets/portfolio/kiqapu-7-1440-e6352205df23.webp 1440w, /assets/portfolio/kiqapu-7-2160-3dd86aa30680.webp 2160w",
+      "color": "#090909"
+    },
+    {
+      "w": 2160,
+      "h": 2984,
+      "webp": "/assets/portfolio/kiqapu-8-480-be5ef0131542.webp 480w, /assets/portfolio/kiqapu-8-720-f524ed68cb24.webp 720w, /assets/portfolio/kiqapu-8-1080-a7089e104e91.webp 1080w, /assets/portfolio/kiqapu-8-1440-4253a1b1e45d.webp 1440w, /assets/portfolio/kiqapu-8-2160-705ec254b2d4.webp 2160w",
+      "color": "#090909"
+    },
+    {
+      "w": 2160,
+      "h": 2061,
+      "webp": "/assets/portfolio/kiqapu-9-480-9a1441a040f2.webp 480w, /assets/portfolio/kiqapu-9-720-aa32a1d452cf.webp 720w, /assets/portfolio/kiqapu-9-1080-c7ebc81625b8.webp 1080w, /assets/portfolio/kiqapu-9-1440-625b6b0400fb.webp 1440w, /assets/portfolio/kiqapu-9-2160-54572140e7d6.webp 2160w",
+      "color": "#090909"
+    }
+  ],
+  "lims": [
+    {
+      "w": 2160,
+      "h": 2172,
+      "webp": "/assets/portfolio/lims-1-480-eb8344a81570.webp 480w, /assets/portfolio/lims-1-720-e00edb885299.webp 720w, /assets/portfolio/lims-1-1080-f3a97539ffd3.webp 1080w, /assets/portfolio/lims-1-1440-963f44213f9c.webp 1440w, /assets/portfolio/lims-1-2160-f0f3612eab58.webp 2160w",
+      "color": "#090909"
+    },
+    {
+      "w": 2160,
+      "h": 2166,
+      "webp": "/assets/portfolio/lims-2-480-c02ce5fa3a11.webp 480w, /assets/portfolio/lims-2-720-1e19753959e3.webp 720w, /assets/portfolio/lims-2-1080-bc96fe477ade.webp 1080w, /assets/portfolio/lims-2-1440-59bf4285ecdc.webp 1440w, /assets/portfolio/lims-2-2160-bad834edc981.webp 2160w",
+      "color": "#090909"
+    },
+    {
+      "w": 2160,
+      "h": 2756,
+      "webp": "/assets/portfolio/lims-3-480-7e2898ae5f90.webp 480w, /assets/portfolio/lims-3-720-18906e620aed.webp 720w, /assets/portfolio/lims-3-1080-c5d88f6bfe25.webp 1080w, /assets/portfolio/lims-3-1440-ede59ad2d7a6.webp 1440w, /assets/portfolio/lims-3-2160-133e910e3f41.webp 2160w",
+      "color": "#090909"
+    }
+  ],
+  "origold": [
+    {
+      "w": 2160,
+      "h": 2070,
+      "webp": "/assets/portfolio/origold-1-480-763ccbd0b1df.webp 480w, /assets/portfolio/origold-1-720-6ca7c4cba8b4.webp 720w, /assets/portfolio/origold-1-1080-5e83c432fc3a.webp 1080w, /assets/portfolio/origold-1-1440-f8af602f3721.webp 1440w, /assets/portfolio/origold-1-2160-09f999564a5a.webp 2160w",
+      "color": "#090909"
+    },
+    {
+      "w": 2160,
+      "h": 2166,
+      "webp": "/assets/portfolio/origold-2-480-b6c63e1607f6.webp 480w, /assets/portfolio/origold-2-720-4ae4ab17cc80.webp 720w, /assets/portfolio/origold-2-1080-18ea05ad3b47.webp 1080w, /assets/portfolio/origold-2-1440-0df16dd1eadc.webp 1440w, /assets/portfolio/origold-2-2160-884efd778329.webp 2160w",
+      "color": "#090909"
+    },
+    {
+      "w": 2160,
+      "h": 2178,
+      "webp": "/assets/portfolio/origold-3-480-0e5ab3224c13.webp 480w, /assets/portfolio/origold-3-720-887b72f0f3fb.webp 720w, /assets/portfolio/origold-3-1080-29cb0ed68f0e.webp 1080w, /assets/portfolio/origold-3-1440-d9f01febec72.webp 1440w, /assets/portfolio/origold-3-2160-742b76409e83.webp 2160w",
+      "color": "#090909"
+    },
+    {
+      "w": 2160,
+      "h": 2157,
+      "webp": "/assets/portfolio/origold-4-480-5d1b2a8a2201.webp 480w, /assets/portfolio/origold-4-720-790f51b38e60.webp 720w, /assets/portfolio/origold-4-1080-033b9b86284b.webp 1080w, /assets/portfolio/origold-4-1440-15e0ca9bd2e7.webp 1440w, /assets/portfolio/origold-4-2160-01f0ac368a27.webp 2160w",
+      "color": "#090909"
+    }
+  ],
+  "election": []
+}

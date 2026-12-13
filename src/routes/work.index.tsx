@@ -1,24 +1,10 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ProjectImage } from "@/components/project-image";
 import { projects } from "@/lib/projects";
 
 export const Route = createFileRoute("/work/")({
-  head: () => ({
-    meta: [
-      { title: "Work — Silikhe" },
-      {
-        name: "description",
-        content:
-          "Selected product design work by Silikhe — fintech, ed-tech, mobility, and editorial.",
-      },
-      { property: "og:title", content: "Work — Silikhe" },
-      {
-        property: "og:description",
-        content:
-          "Selected product design work by Silikhe — fintech, ed-tech, mobility, and editorial.",
-      },
-    ],
-  }),
+  head: () => pageHead("/work"),
   component: WorkIndex,
 });
 
@@ -80,9 +66,10 @@ function WorkIndex() {
                 {p.cover ? (
                   <ProjectImage
                     image={p.cover}
-                    alt={p.name}
-                    loading="lazy"
-                    sizes="(min-width: 768px) 33vw, 100vw"
+                    alt={`${p.name} — ${p.client} product design preview`}
+                    loading={i === 0 ? "eager" : "lazy"}
+                    fetchPriority={i === 0 ? "high" : "auto"}
+                    sizes="(min-width: 1440px) 416px, (min-width: 768px) calc((100vw - 194px) / 3), calc(100vw - 50px)"
                     className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.08]"
                   />
                 ) : (

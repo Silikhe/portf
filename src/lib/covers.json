@@ -1,0 +1,57 @@
+{
+  "covers": {
+    "base": {
+      "w": 1440,
+      "h": 1080,
+      "webp": "/assets/portfolio/base-cover-400-8df1ee755dde.webp 400w, /assets/portfolio/base-cover-640-f75dbec5b5ba.webp 640w, /assets/portfolio/base-cover-960-942f082f6925.webp 960w, /assets/portfolio/base-cover-1440-f0ad1ca00d30.webp 1440w"
+    },
+    "cargo": {
+      "w": 1440,
+      "h": 999,
+      "webp": "/assets/portfolio/cargo-cover-400-5b37dd7fb590.webp 400w, /assets/portfolio/cargo-cover-640-3961b4a0559d.webp 640w, /assets/portfolio/cargo-cover-960-1fed69bb53cb.webp 960w, /assets/portfolio/cargo-cover-1440-80db6dd9bed0.webp 1440w"
+    },
+    "chlorox": {
+      "w": 1440,
+      "h": 999,
+      "webp": "/assets/portfolio/chlorox-cover-400-74d1c8878d7f.webp 400w, /assets/portfolio/chlorox-cover-640-50d2106e5ee2.webp 640w, /assets/portfolio/chlorox-cover-960-5033d1c8303f.webp 960w, /assets/portfolio/chlorox-cover-1440-3febb5a8c1c1.webp 1440w"
+    },
+    "comply": {
+      "w": 1440,
+      "h": 1080,
+      "webp": "/assets/portfolio/comply-cover-400-107d9a11e459.webp 400w, /assets/portfolio/comply-cover-640-d47c2dc54ef2.webp 640w, /assets/portfolio/comply-cover-960-b021d2d62ec2.webp 960w, /assets/portfolio/comply-cover-1440-99c57f55327b.webp 1440w"
+    },
+    "fleet": {
+      "w": 1440,
+      "h": 1080,
+      "webp": "/assets/portfolio/fleet-cover-400-da3150365be7.webp 400w, /assets/portfolio/fleet-cover-640-5c3a64958a3c.webp 640w, /assets/portfolio/fleet-cover-960-ad6e4c7b02b7.webp 960w, /assets/portfolio/fleet-cover-1440-2c2212df8a70.webp 1440w"
+    },
+    "kiqapu": {
+      "w": 1440,
+      "h": 1080,
+      "webp": "/assets/portfolio/kiqapu-cover-400-e98c9a343c77.webp 400w, /assets/portfolio/kiqapu-cover-640-af8bec6dad89.webp 640w, /assets/portfolio/kiqapu-cover-960-384c85d18c5b.webp 960w, /assets/portfolio/kiqapu-cover-1440-e4e3a4ba3443.webp 1440w"
+    },
+    "lims": {
+      "w": 1440,
+      "h": 999,
+      "webp": "/assets/portfolio/lims-cover-400-2b1823b71d98.webp 400w, /assets/portfolio/lims-cover-640-96b7becf0b17.webp 640w, /assets/portfolio/lims-cover-960-7307ccdd01ac.webp 960w, /assets/portfolio/lims-cover-1440-d6cc3b030033.webp 1440w"
+    },
+    "mcarfix": {
+      "w": 1440,
+      "h": 1080,
+      "webp": "/assets/portfolio/mcarfix-cover-400-4a3604d4d3c1.webp 400w, /assets/portfolio/mcarfix-cover-640-b96881fa6bb7.webp 640w, /assets/portfolio/mcarfix-cover-960-869e7bf667f9.webp 960w, /assets/portfolio/mcarfix-cover-1440-bfbae7d9e952.webp 1440w"
+    }
+  },
+  "social": {
+    "base": "/assets/portfolio/base-social-e31ea32b2eb7.jpg",
+    "cargo": "/assets/portfolio/cargo-social-90137d92c00c.jpg",
+    "chlorox": "/assets/portfolio/chlorox-social-2eb53cbee8f3.jpg",
+    "comply": "/assets/portfolio/comply-social-3121fc3cd456.jpg",
+    "fleet": "/assets/portfolio/fleet-social-54a6f66f7ef2.jpg",
+    "kiqapu": "/assets/portfolio/kiqapu-social-403ad889e6c7.jpg",
+    "lims": "/assets/portfolio/lims-social-257101642710.jpg",
+    "mcarfix": "/assets/portfolio/mcarfix-social-71e0910ca250.jpg",
+    "funza": "/assets/portfolio/funza-social-ce1a2c719027.jpg",
+    "origold": "/assets/portfolio/origold-social-f316dfb36cfd.jpg",
+    "election": "/assets/portfolio/election-social-f2233e3a20cc.jpg"
+  }
+}

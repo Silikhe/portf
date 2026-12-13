@@ -1,30 +1,30 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { ArrowUp, Link2, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import { toast } from "sonner";
 import { ProjectImage } from "@/components/project-image";
+import { panelDescriptions } from "@/lib/panel-descriptions";
+import { galleryFor } from "@/lib/gallery";
 import { SiteHeader } from "@/components/site-header";
-import { getProject, projects, type Project, type Section } from "@/lib/projects";
+import { getProject, projects, type Section } from "@/lib/projects";
 
 export const Route = createFileRoute("/work/$slug")({
   head: ({ params }) => {
-    const p = getProject(params.slug);
-    const title = p ? `${p.name} — Silikhe` : "Case Study — Silikhe";
-    const description = p?.description ?? "Case study from Silikhe's portfolio.";
-    return {
-      meta: [
-        { title },
-        { name: "description", content: description },
-        { property: "og:title", content: title },
-        { property: "og:description", content: description },
-        ...(p?.cover ? [{ property: "og:image", content: p.cover.img.src }] : []),
-      ],
-    };
+    const project = getProject(params.slug);
+    return project
+      ? pageHead(project)
+      : {
+          meta: [
+            { title: "Case study not found — Silas Silikhe" },
+            { name: "robots", content: "noindex" },
+          ],
+        };
   },
-  loader: ({ params }): { project: Project } => {
+  loader: ({ params }) => {
     const project = getProject(params.slug);
     if (!project) throw notFound();
-    return { project };
+    return project.slug;
   },
   notFoundComponent: () => (
     <div className="min-h-screen flex items-center justify-center bg-background text-foreground">
@@ -137,10 +137,10 @@ function CaseStudyActions({
 }
 
 function CaseStudy() {
-  const { project } = Route.useLoaderData() as { project: Project };
+  const project = getProject(Route.useLoaderData())!;
   const idx = projects.findIndex((p) => p.slug === project.slug);
   const next = projects[(idx + 1) % projects.length];
-  const singleImage = project.sections.find((section) => section.image)?.image ?? project.cover;
+  const gallery = galleryFor(project.artwork);
   const externalLinks = project.externalLinks;
 
   useEffect(() => {
@@ -157,7 +157,7 @@ function CaseStudy() {
     };
   }, [externalLinks, project.name]);
 
-  if (project.singleImage) {
+  if (gallery) {
     return (
       <div className="min-h-screen bg-background text-foreground">
         <SiteHeader caseStudy />
@@ -167,19 +167,25 @@ function CaseStudy() {
           <h1 className="font-bold tracking-[-0.035em] leading-[1.02] text-[clamp(48px,5vw,72px)]">
             {project.name}
           </h1>
+          <p className="sr-only">
+            {project.role}, {project.year}. {project.description}
+          </p>
         </section>
 
-        <section className="mx-auto w-full max-w-[1440px] px-0 pb-10 md:pb-16">
+        <section
+          aria-label={project.name + " case study"}
+          className="mx-auto w-full max-w-[1440px] px-0 pb-10 md:pb-16"
+        >
           <div className="w-full overflow-hidden rounded-2xl bg-black">
-            {(project.images ?? (singleImage ? [singleImage] : [])).map((image, index) => (
+            {gallery.map(({ image, color }, index) => (
               <ProjectImage
                 key={image.img.src}
+                placeholder={color}
                 image={image}
-                alt={`${project.name} case study image ${index + 1}`}
+                alt={`${project.name} — ${panelDescriptions[project.artwork]?.[index] ?? project.tagline}`}
                 loading={index === 0 ? "eager" : "lazy"}
                 fetchPriority={index === 0 ? "high" : "auto"}
-                sizes="100vw"
-                showProgress
+                sizes="(min-width: 1440px) 1440px, 100vw"
               />
             ))}
           </div>
@@ -199,7 +205,7 @@ function CaseStudy() {
         <p className="text-[12px] uppercase tracking-[0.22em] text-muted-foreground mb-6">
           Case Study
         </p>
-        <h1 className="font-bold tracking-[-0.035em] leading-[1.02] text-[clamp(92px,8vw,58px)] max-w-full">
+        <h1 className="font-bold tracking-[-0.035em] leading-[1.02] text-[clamp(36px,8vw,92px)] max-w-full">
           {project.name}: <span className="text-muted-foreground">{project.tagline}</span>
         </h1>
         <p className="mt-10 max-w-[68ch] text-[18px] md:text-[22px] leading-[1.5] text-muted-foreground">
@@ -215,13 +221,12 @@ function CaseStudy() {
           {project.cover && (
             <ProjectImage
               image={project.cover}
-              alt={project.name}
+              alt={`${project.name} — ${project.tagline}`}
               loading="eager"
               fetchPriority="high"
-              sizes="(min-width: 768px) 88vw, 100vw"
+              sizes="(min-width: 1440px) 1312px, (min-width: 768px) calc(100vw - 128px), calc(100vw - 48px)"
               wrapperClassName="absolute inset-0"
               className="h-full w-full object-cover"
-              showProgress
             />
           )}
         </div>
@@ -339,7 +344,7 @@ function CaseStudy() {
                                   image={s.image}
                                   alt={s.imageAlt ?? s.heading}
                                   loading="lazy"
-                                  sizes="(min-width: 768px) 52vw, 100vw"
+                                  sizes="(min-width: 1440px) 624px, (min-width: 768px) calc(52vw - 124px), calc(100vw - 104px)"
                                   wrapperClassName={
                                     s.imageFit === "natural" ? "" : "absolute inset-0"
                                   }
@@ -348,7 +353,6 @@ function CaseStudy() {
                                       ? "block h-auto w-full object-contain"
                                       : "absolute inset-0 h-full w-full object-cover"
                                   }
-                                  showProgress
                                 />
                               </div>
                               {s.caption && (
